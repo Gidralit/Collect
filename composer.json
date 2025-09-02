@@ -1,0 +1,24 @@
+{
+  "name": "gidralit/collect",
+  "description": "Модуль работает с массивами",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Федька",
+      "email": "feodorkrutkin23@gmail.com"
+    }
+  ],
+  "minimum-stabiluty": "dev",
+  "require": {
+    "php": "^7.4 | ^8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Collect\\": "src/"
+    },
+    "files": [
+      "src/helpers.php"
+    ]
+  }
+}
