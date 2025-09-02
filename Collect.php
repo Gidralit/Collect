@@ -11,7 +11,7 @@ class Collect
         $this->array = $array;
     }
 
-    public function get($key = null):
+    public function get($key = null)
     {
         return $this->array[$key] ?? $this->array;
     }
@@ -81,5 +81,10 @@ class Collect
     {
         array_splice($index, $length);
         return $this;
+    }
+
+    public function clear(): void
+    {
+        $this->array = [];
     }
 }
